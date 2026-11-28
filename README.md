@@ -1,1 +1,8 @@
-# CSA1401-compiler-design-
+[Experiments 36 to 40 Comiler Design.pdf](https://github.com/user-attachments/files/35544857/Experiments.36.to.40.Comiler.Design.pdf)
+[Experiments 31 to 35 Comiler Design.pdf](https://github.com/user-attachments/files/35544856/Experiments.31.to.35.Comiler.Design.pdf)
+[Experiments 26 to 30 Comiler Design.pdf](https://github.com/user-attachments/files/35544854/Experiments.26.to.30.Comiler.Design.pdf)
+[Experiments 21 to 25 Comiler Design.pdf](https://github.com/user-attachments/files/35544848/Experiments.21.to.25.Comiler.Design.pdf)
+[Experiments 16 to 20 Comiler Design.pdf](https://github.com/user-attachments/files/35544845/Experiments.16.to.20.Comiler.Design.pdf)
+[Experiments 11 to 15 Comiler Design.pdf](https://github.com/user-attachments/files/35544843/Experiments.11.to.15.Comiler.Design.pdf)
+[Experiments 6 to 10 Comiler Design.pdf](https://github.com/user-attachments/files/35544841/Experiments.6.to.10.Comiler.Design.pdf)
+[Experiments 1 to 5 Compiler Design.pdf](https://github.com/user-attachments/files/35544838/Experiments.1.to.5.Compiler.Design.pdf)
